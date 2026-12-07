@@ -1,0 +1,122 @@
+[
+  {
+    "id": "verde",
+    "nombreFunda": "Funda verde (orgánicos)",
+    "claveColorFunda": "verde",
+    "esManejoEspecial": false,
+    "orden": 1,
+    "resumen": "Residuos biodegradables de cocina y restos vegetales.",
+    "residuosIncluidos": [
+      "Cáscaras de frutas y verduras",
+      "Restos de comida y café",
+      "Hojas secas y restos de poda pequeña"
+    ],
+    "residuosExcluidos": [
+      "Plásticos, botellas y envases",
+      "Papel higiénico y pañales",
+      "Aceite usado o pilas"
+    ],
+    "indicaciones": "Escurrir líquidos antes de cerrar bien la funda.",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-20T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "azul",
+    "nombreFunda": "Funda azul (reciclables)",
+    "claveColorFunda": "azul",
+    "esManejoEspecial": false,
+    "orden": 2,
+    "resumen": "Materiales secos y limpios aprovechables para reciclaje.",
+    "residuosIncluidos": [
+      "Botellas plásticas limpias y aplastadas",
+      "Cartón y papel seco sin grasa",
+      "Latas y envases metálicos limpios"
+    ],
+    "residuosExcluidos": [
+      "Cartón o servilletas con grasa o comida",
+      "Papel higiénico o toallas húmedas",
+      "Residuos orgánicos húmedos"
+    ],
+    "indicaciones": "Enjuagar y secar los envases antes de depositarlos.",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-20T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "negra",
+    "nombreFunda": "Funda negra (no aprovechables)",
+    "claveColorFunda": "negra",
+    "esManejoEspecial": false,
+    "orden": 3,
+    "resumen": "Desechos comunes no reciclables ni compostables.",
+    "residuosIncluidos": [
+      "Papel higiénico y toallas sanitarias",
+      "Pañales desechables",
+      "Envolturas metalizadas o papel sucio con grasa"
+    ],
+    "residuosExcluidos": [
+      "Residuos reciclables limpios",
+      "Pilas, baterías y desechos peligrosos",
+      "Escombros y restos de construcción"
+    ],
+    "indicaciones": "Cerrar con doble nudo para evitar derrames.",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-20T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "manejo-especial",
+    "nombreFunda": "Manejo especial (no en fundas domiciliarias)",
+    "claveColorFunda": "especial",
+    "esManejoEspecial": true,
+    "orden": 4,
+    "resumen": "Residuos que no deben entregarse en la recolección domiciliaria común.",
+    "residuosIncluidos": [
+      "Pilas y baterías usadas",
+      "Aceite de cocina usado en botella cerrada",
+      "Medicamentos caducados y electrónicos pequeños"
+    ],
+    "residuosExcluidos": [],
+    "indicaciones": "Separar aparte y entregar en puntos autorizados o campañas municipales.",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-20T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "blanca-piloto",
+    "nombreFunda": "Funda blanca (piloto diferenciado)",
+    "claveColorFunda": "blanca",
+    "esManejoEspecial": false,
+    "orden": 5,
+    "resumen": "Categoría preliminar en revisión institucional.",
+    "residuosIncluidos": [],
+    "residuosExcluidos": [],
+    "estadoConfirmacion": "no_confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-18T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "gris-vencida",
+    "nombreFunda": "Funda gris (registro vencido)",
+    "claveColorFunda": "gris",
+    "esManejoEspecial": false,
+    "orden": 6,
+    "resumen": "Referencia histórica sujeta a reverificación.",
+    "residuosIncluidos": [
+      "Envases secos clasificados según campaña previa"
+    ],
+    "residuosExcluidos": [
+      "Residuos orgánicos húmedos"
+    ],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-06-01T12:00:00Z",
+    "activo": true
+  }
+]

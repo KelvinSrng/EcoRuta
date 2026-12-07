@@ -1,0 +1,91 @@
+[
+  {
+    "barrioId": "san-sebastian",
+    "turnos": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "07:00",
+        "horaFin": "09:00",
+        "nombreFunda": "Funda verde (orgánicos)",
+        "claveColorFunda": "verde",
+        "nota": "Sacar 15 minutos antes"
+      },
+      {
+        "diaSemana": 3,
+        "horaInicio": "07:00",
+        "horaFin": "09:00",
+        "nombreFunda": "Funda azul (reciclables)",
+        "claveColorFunda": "azul"
+      },
+      {
+        "diaSemana": 5,
+        "horaInicio": "07:00",
+        "horaFin": "09:00",
+        "nombreFunda": "Funda negra (no aprovechables)",
+        "claveColorFunda": "negra"
+      }
+    ],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-20T12:00:00Z",
+    "activo": true
+  },
+  {
+    "barrioId": "jipiro",
+    "turnos": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "14:00",
+        "horaFin": "16:00",
+        "nombreFunda": "Funda verde (orgánicos)",
+        "claveColorFunda": "verde"
+      },
+      {
+        "diaSemana": 6,
+        "horaInicio": "14:00",
+        "horaFin": "16:00",
+        "nombreFunda": "Funda negra (no aprovechables)",
+        "claveColorFunda": "negra"
+      }
+    ],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-10-01T12:00:00Z",
+    "activo": true
+  },
+  {
+    "barrioId": "motupe-sector-norte",
+    "turnos": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "08:00",
+        "horaFin": "10:00",
+        "nombreFunda": "Funda negra (rechazo)",
+        "claveColorFunda": "negra"
+      }
+    ],
+    "estadoConfirmacion": "no_confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-18T12:00:00Z",
+    "activo": true
+  },
+  {
+    "barrioId": "daniel-alvarez",
+    "turnos": [
+      {
+        "diaSemana": 1,
+        "nombreFunda": "Funda verde (orgánicos)",
+        "claveColorFunda": "verde"
+      },
+      {
+        "diaSemana": 4,
+        "horaInicio": "15:00",
+        "horaFin": "17:00"
+      }
+    ],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-18T12:00:00Z",
+    "activo": true
+  }
+]

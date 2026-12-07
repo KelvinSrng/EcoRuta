@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /barrios/{barrioId} {
+      allow get, list: if true;
+      allow write: if false;
+    }
+
+    match /horarios_barrio/{barrioId} {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    match /guia_fundas/{fundaId} {
+      allow get, list: if true;
+      allow write: if false;
+    }
+
+    match /residuos_clasificados/{residuoId} {
+      allow get, list: if true;
+      allow write: if false;
+    }
+
+    match /estados_recorrido/{barrioId} {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

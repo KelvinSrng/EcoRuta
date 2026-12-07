@@ -1,0 +1,372 @@
+{
+  "fuenteGeneral": "Esquema Municipio de Loja (loja.gob.ec) · Catálogo base EcoRuta Loja",
+  "barrios": [
+    {
+      "id": "centro-historico",
+      "nombreOficial": "Centro Histórico (El Sagrario)",
+      "parroquia": "El Sagrario",
+      "nombresAlternativos": ["Centro", "Parque Central", "Puerta de la Ciudad"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "san-sebastian",
+      "nombreOficial": "San Sebastián",
+      "parroquia": "San Sebastián",
+      "nombresAlternativos": ["Barrio San Sebas", "Plaza de la Independencia"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "ciudad-victoria",
+      "nombreOficial": "Ciudad Victoria",
+      "parroquia": "San Sebastián",
+      "nombresAlternativos": ["La Victoria"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "la-pradera",
+      "nombreOficial": "La Pradera",
+      "parroquia": "San Sebastián",
+      "nombresAlternativos": ["Urbanización La Pradera"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "daniel-alvarez",
+      "nombreOficial": "Daniel Álvarez Burneo",
+      "parroquia": "Sucre",
+      "nombresAlternativos": ["Daniel Alvarez", "Tebaida Baja"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "sucre-centro",
+      "nombreOficial": "Sucre · Clodoveo Carrión",
+      "parroquia": "Sucre",
+      "nombresAlternativos": ["Clodoveo", "Epoca", "Las Pitas"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "jipiro",
+      "nombreOficial": "Jipiro",
+      "parroquia": "El Valle",
+      "nombresAlternativos": ["Ciudadela Jipiro", "Jipiro Alto", "Parque Jipiro"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "el-valle-centro",
+      "nombreOficial": "El Valle",
+      "parroquia": "El Valle",
+      "nombresAlternativos": ["Iglesia El Valle", "Pedestal"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "motupe",
+      "nombreOficial": "Motupe",
+      "parroquia": "El Valle",
+      "nombresAlternativos": ["Motupe Sector Norte", "Carigán"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "sauces-norte",
+      "nombreOficial": "Sauces Norte",
+      "parroquia": "El Valle",
+      "nombresAlternativos": ["Los Sauces"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "punzara",
+      "nombreOficial": "Punzara",
+      "parroquia": "Punzara",
+      "nombresAlternativos": ["Ciudadela Punzara", "Ciudad Alegría"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "la-argelia",
+      "nombreOficial": "La Argelia",
+      "parroquia": "Punzara",
+      "nombresAlternativos": ["Argelia", "UNL"],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    }
+  ],
+  "horarios": [
+    {
+      "barrioId": "centro-historico",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "nota": "Horario nocturno céntrico desde las 19:00" },
+        { "diaSemana": 2, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "19:00", "horaFin": "21:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "san-sebastian",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "nota": "Sacar 15 minutos antes del paso" },
+        { "diaSemana": 2, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "ciudad-victoria",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "08:30", "horaFin": "10:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 3, "horaInicio": "08:30", "horaFin": "10:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "08:30", "horaFin": "10:30", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "08:30", "horaFin": "10:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "08:30", "horaFin": "10:30", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "la-pradera",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "daniel-alvarez",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "07:30", "horaFin": "09:30", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "sucre-centro",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "09:00", "horaFin": "11:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "jipiro",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "14:00", "horaFin": "16:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "el-valle-centro",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "08:00", "horaFin": "10:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "motupe",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "10:00", "horaFin": "12:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 3, "horaInicio": "10:00", "horaFin": "12:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "10:00", "horaFin": "12:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "10:00", "horaFin": "12:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "10:00", "horaFin": "12:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "sauces-norte",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "13:30", "horaFin": "15:30", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "punzara",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "07:00", "horaFin": "09:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "barrioId": "la-argelia",
+      "turnos": [
+        { "diaSemana": 1, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 2, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" },
+        { "diaSemana": 3, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 4, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul" },
+        { "diaSemana": 5, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde" },
+        { "diaSemana": 6, "horaInicio": "15:00", "horaFin": "17:00", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra" }
+      ],
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    }
+  ],
+  "guiaFundas": [
+    {
+      "id": "verde",
+      "nombreFunda": "Funda verde (orgánicos)",
+      "claveColorFunda": "verde",
+      "esManejoEspecial": false,
+      "orden": 1,
+      "resumen": "Residuos biodegradables de cocina, frutas, verduras y restos vegetales.",
+      "residuosIncluidos": [
+        "Cáscaras de frutas y verduras",
+        "Restos de comida preparada sin líquidos sueltos",
+        "Posos de café, bolsas de té y cáscaras de huevo",
+        "Hojas secas y restos de poda pequeña del jardín"
+      ],
+      "residuosExcluidos": [
+        "Plásticos, botellas PET y fundas de snacks",
+        "Papel higiénico, toallas sanitarias y pañales",
+        "Aceite usado, pilas o vidrios rotos"
+      ],
+      "indicaciones": "Escurrir líquidos antes de cerrar bien la funda; en Loja los orgánicos se recogen lunes, miércoles y viernes.",
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "azul",
+      "nombreFunda": "Funda azul (reciclables)",
+      "claveColorFunda": "azul",
+      "esManejoEspecial": false,
+      "orden": 2,
+      "resumen": "Materiales secos, limpios y aprovechables para reciclaje.",
+      "residuosIncluidos": [
+        "Botellas plásticas PET aplastadas y sin líquido",
+        "Cartón corrugado doblado y papel limpio sin grasa",
+        "Latas de aluminio, hojalata y envases limpios",
+        "Frascos de vidrio enteros, limpios y secos"
+      ],
+      "residuosExcluidos": [
+        "Cajas de pizza o servilletas con grasa o restos de comida",
+        "Papel higiénico, pañales o pañuelos usados",
+        "Residuos orgánicos húmedos"
+      ],
+      "indicaciones": "Enjuagar, escurrir y aplastar botellas o cajas para reducir volumen.",
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "negra",
+      "nombreFunda": "Funda negra (no aprovechables)",
+      "claveColorFunda": "negra",
+      "esManejoEspecial": false,
+      "orden": 3,
+      "resumen": "Desechos comunes no reciclables ni biodegradables.",
+      "residuosIncluidos": [
+        "Papel higiénico, mascarillas y toallas sanitarias",
+        "Pañales desechables bien cerrados",
+        "Envolturas metalizadas de snacks y papel carbón",
+        "Cartón o servilletas contaminadas con grasa"
+      ],
+      "residuosExcluidos": [
+        "Desechos orgánicos de cocina",
+        "Material reciclable limpio y seco",
+        "Pilas, baterías, focos y aceite quemado"
+      ],
+      "indicaciones": "Asegurar con doble nudo antes de sacar únicamente en el horario correspondiente.",
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    },
+    {
+      "id": "manejo-especial",
+      "nombreFunda": "Manejo especial (no en fundas domiciliarias)",
+      "claveColorFunda": "especial",
+      "esManejoEspecial": true,
+      "orden": 4,
+      "resumen": "Residuos peligrosos o especiales que no deben entregarse en la recolección domiciliaria común.",
+      "residuosIncluidos": [
+        "Pilas y baterías de equipos o controles",
+        "Aceite de cocina usado en botella plástica cerrada",
+        "Focos ahorradores, tubos fluorescentes y electrónicos pequeños",
+        "Medicamentos caducados y envases de químicos"
+      ],
+      "residuosExcluidos": [],
+      "indicaciones": "Mantener separados, cerrados y entregar en puntos de acopio o campañas autorizadas del Municipio de Loja.",
+      "estadoConfirmacion": "confirmado",
+      "activo": true
+    }
+  ],
+  "residuos": [
+    { "id": "cascaras-fruta", "nombre": "Cáscaras de frutas y verduras", "palabrasClave": ["cascaras", "fruta", "verdura", "organico", "cocina"], "disposicion": "en_funda", "guiaFundaId": "verde", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "nota": "Escurrir exceso de agua antes de cerrar la funda.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "restos-comida", "nombre": "Sobras de comida y huesos pequeños", "palabrasClave": ["comida", "almuerzo", "sobras", "huesos", "arroz"], "disposicion": "en_funda", "guiaFundaId": "verde", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "nota": "Evitar sopas o aceites líquidos sueltos.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "restos-cafe", "nombre": "Posos de café y bolsas de té", "palabrasClave": ["cafe", "posos", "te", "infusion", "organicos"], "disposicion": "en_funda", "guiaFundaId": "verde", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "cascaras-huevo", "nombre": "Cáscaras de huevo y restos de pan", "palabrasClave": ["huevo", "pan", "cocina", "biodegradable"], "disposicion": "en_funda", "guiaFundaId": "verde", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "hojas-jardin", "nombre": "Hojas secas, césped y poda ligera", "palabrasClave": ["hojas", "cesped", "jardin", "ramas", "plantas"], "disposicion": "en_funda", "guiaFundaId": "verde", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "botella-plastica", "nombre": "Botella plástica (PET) y galones limpios", "palabrasClave": ["botella", "plastica", "plastico", "pet", "agua", "cola"], "disposicion": "en_funda", "guiaFundaId": "azul", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul", "nota": "Vaciar, aplastar y mantener limpia y seca.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "carton-limpio", "nombre": "Cartón, cajas y papel limpio", "palabrasClave": ["carton", "caja", "papel", "cuaderno", "periodico", "archivo"], "disposicion": "en_funda", "guiaFundaId": "azul", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul", "nota": "Aplastar las cajas y evitar contacto con humedad o grasa.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "latas-aluminio", "nombre": "Latas de aluminio y envases metálicos limpios", "palabrasClave": ["lata", "aluminio", "atun", "bebida", "metal"], "disposicion": "en_funda", "guiaFundaId": "azul", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul", "nota": "Enjuagar brevemente para evitar olores.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "frascos-vidrio", "nombre": "Botellas y frascos de vidrio enteros", "palabrasClave": ["vidrio", "frasco", "botella vidrio", "conserva"], "disposicion": "en_funda", "guiaFundaId": "azul", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul", "nota": "Entregar limpios y protegidos; si está roto, envolver en cartón etiquetado.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "envases-tetrapak", "nombre": "Envases Tetra Pak de leche o jugo lavados", "palabrasClave": ["tetrapak", "leche", "jugo", "carton leche"], "disposicion": "en_funda", "guiaFundaId": "azul", "nombreFunda": "Funda azul (reciclables)", "claveColorFunda": "azul", "nota": "Enjuagar, escurrir y aplastar antes de guardar.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "carton-con-grasa", "nombre": "Cartón con grasa, pizza o servilletas sucias", "palabrasClave": ["carton", "grasa", "pizza", "papel sucio", "servilleta"], "disposicion": "en_funda", "guiaFundaId": "negra", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra", "nota": "El papel o cartón manchado de grasa contamina el reciclaje.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "papel-higienico", "nombre": "Papel higiénico, mascarillas y pañales", "palabrasClave": ["papel higienico", "panal", "panales", "mascarilla", "bano"], "disposicion": "en_funda", "guiaFundaId": "negra", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "envolturas-snacks", "nombre": "Envolturas metalizadas de snacks y galletas", "palabrasClave": ["envoltura", "funda", "papitas", "galleta", "empaque"], "disposicion": "en_funda", "guiaFundaId": "negra", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "espumafon-usado", "nombre": "Bandejas de espumafón o vasos descartables con restos", "palabrasClave": ["espumafon", "vaso", "descartable", "tarrina"], "disposicion": "en_funda", "guiaFundaId": "negra", "nombreFunda": "Funda negra (no aprovechables)", "claveColorFunda": "negra", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "pilas-usadas", "nombre": "Pilas y baterías usadas", "palabrasClave": ["pilas", "baterias", "bateria", "control remoto", "celular"], "disposicion": "manejo_especial", "nota": "No depositar en fundas domiciliarias; entregar en puntos de acopio autorizados.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "aceite-cocina-usado", "nombre": "Aceite de cocina usado", "palabrasClave": ["aceite", "aceite usado", "fritura", "cocina"], "disposicion": "manejo_especial", "nota": "Guardar en botella plástica bien tapada; nunca arrojar al desagüe.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "focos-ahorradores", "nombre": "Focos ahorradores y tubos fluorescentes", "palabrasClave": ["foco", "bombillo", "fluorescente", "led"], "disposicion": "manejo_especial", "nota": "Proteger en caja para evitar rotura y llevar a puntos de acopio.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "medicamentos-caducados", "nombre": "Medicamentos caducados y jeringas selladas", "palabrasClave": ["medicamentos", "pastillas", "jarabe", "caducado", "farmacia"], "disposicion": "manejo_especial", "nota": "Entregar en puntos seguros de farmacias o centros autorizados.", "estadoConfirmacion": "confirmado", "activo": true },
+    { "id": "electronicos-pequenos", "nombre": "Cables, cargadores y electrónicos dañados", "palabrasClave": ["cables", "cargador", "electronico", "mouse", "teclado"], "disposicion": "manejo_especial", "nota": "Acopiar para campañas de residuos electrónicos (RAEE).", "estadoConfirmacion": "confirmado", "activo": true }
+  ],
+  "estadosRecorrido": [
+    { "barrioId": "centro-historico", "estadoOperativo": "proximo_a_iniciar", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 10, "tramoActual": "Puerta de la Ciudad · Av. Universitaria (referencia)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "19:00", "horaEstimadaFin": "21:00", "notaEstimacion": "Ventana nocturna referencial para el perímetro céntrico.", "activo": true },
+    { "barrioId": "san-sebastian", "estadoOperativo": "en_recorrido", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 8, "tramoActual": "Plaza San Sebastián y calles aledañas (referencia)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "07:00", "horaEstimadaFin": "09:00", "notaEstimacion": "Ventana aproximada sujeta a tráfico y clima.", "activo": true },
+    { "barrioId": "jipiro", "estadoOperativo": "en_recorrido", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 12, "tramoActual": "Av. Salvador Bustamante Celi · Parque Jipiro (referencia)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "14:00", "horaEstimadaFin": "16:00", "notaEstimacion": "Ventana vespertina referencial de paso.", "activo": true },
+    { "barrioId": "daniel-alvarez", "estadoOperativo": "completado", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 25, "tramoActual": "Sector Tebaida / Daniel Álvarez (turno cubierto)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "07:30", "horaEstimadaFin": "09:30", "notaEstimacion": "Recorrido del turno completado.", "activo": true },
+    { "barrioId": "el-valle-centro", "estadoOperativo": "en_recorrido", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 15, "tramoActual": "Parque El Valle y vías principales (referencia)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "08:00", "horaEstimadaFin": "10:00", "notaEstimacion": "Ventana estimada del sector.", "activo": true },
+    { "barrioId": "punzara", "estadoOperativo": "proximo_a_iniciar", "estadoConfirmacion": "confirmado", "actualizadoHaceMinutos": 18, "tramoActual": "Sector Ciudad Alegría · Punzara (referencia)", "nombreFunda": "Funda verde (orgánicos)", "claveColorFunda": "verde", "horaEstimadaInicio": "07:00", "horaEstimadaFin": "09:00", "notaEstimacion": "Ventana matutina referencial.", "activo": true }
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "barrioId": "san-sebastian",
+    "estadoOperativo": "en_recorrido",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoHaceMinutos": 15,
+    "tramoActual": "Av. Universitaria y 10 de Agosto (ejemplo emulador)",
+    "nombreFunda": "Funda verde (orgánicos)",
+    "claveColorFunda": "verde",
+    "horaEstimadaInicio": "07:15",
+    "horaEstimadaFin": "08:00",
+    "notaEstimacion": "Ventana aproximada de paso; sujeta a tráfico y clima.",
+    "activo": true
+  },
+  {
+    "barrioId": "jipiro",
+    "estadoOperativo": "proximo_a_iniciar",
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-10-01T12:00:00Z",
+    "tramoActual": "Parque Jipiro sector norte (ejemplo emulador)",
+    "nombreFunda": "Funda verde (orgánicos)",
+    "claveColorFunda": "verde",
+    "activo": true
+  },
+  {
+    "barrioId": "motupe-sector-norte",
+    "estadoOperativo": "en_recorrido",
+    "estadoConfirmacion": "no_confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoHaceMinutos": 10,
+    "activo": true
+  },
+  {
+    "barrioId": "daniel-alvarez",
+    "estadoOperativo": "en_recorrido",
+    "estadoConfirmacion": "confirmado",
+    "fuente": null,
+    "actualizadoEl": null,
+    "activo": true
+  }
+]

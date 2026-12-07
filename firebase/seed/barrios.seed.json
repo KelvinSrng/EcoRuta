@@ -1,0 +1,62 @@
+[
+  {
+    "id": "san-sebastian",
+    "nombreOficial": "San Sebastián",
+    "parroquia": "San Sebastián",
+    "nombresAlternativos": ["Barrio San Sebas", "La Independencia"],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-15T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "jipiro",
+    "nombreOficial": "Jipiro",
+    "parroquia": "El Valle",
+    "nombresAlternativos": ["Ciudadela Jipiro", "Jipiro Alto"],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-10T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "la-pradera",
+    "nombreOficial": "La Pradera",
+    "parroquia": null,
+    "nombresAlternativos": [],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-06-01T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "motupe-sector-norte",
+    "nombreOficial": "Motupe Sector Norte",
+    "parroquia": "El Valle",
+    "nombresAlternativos": ["Motupe"],
+    "estadoConfirmacion": "no_confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-11-12T12:00:00Z",
+    "activo": true
+  },
+  {
+    "id": "daniel-alvarez",
+    "nombreOficial": "Daniel Álvarez Burneo",
+    "parroquia": "Sucre",
+    "nombresAlternativos": ["Daniel Alvarez"],
+    "estadoConfirmacion": "confirmado",
+    "fuente": null,
+    "actualizadoEl": null,
+    "activo": true
+  },
+  {
+    "id": "barrio-retirado-demo",
+    "nombreOficial": "Sector Antiguo Sur",
+    "parroquia": "Punzara",
+    "nombresAlternativos": [],
+    "estadoConfirmacion": "confirmado",
+    "fuente": "Dato de ejemplo (emulador) - Municipio de Loja",
+    "actualizadoEl": "2026-10-01T12:00:00Z",
+    "activo": false
+  }
+]
